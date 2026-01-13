@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm [Tilek] 👋
 
-<!--
-**Southampton77/Southampton77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Developer | Fullstack course student**
 
-Here are some ideas to get you started:
+Я начинающий разработчик. Сейчас активно закладываю фундамент в программировании и осваиваю инструменты разработки. Недавно успешно прошел курс по Git и GitHub на Stepik.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Мой текущий стек:
+- **Version Control:** Git, GitHub
+- **Languages:** CSS,HTML (в процессе изучения)
+- **Tools:** VS Code, Terminal
+
+### 🚀 Сейчас я:
+- 🌱 Углубляюсь в изучение JS
+- 🔍 Изучаю практики оформления кода
+
+### 📫 Связь со мной:
+- **Telegram:** @Tilek16
+- **Email:** tilek161277@gmail.com
